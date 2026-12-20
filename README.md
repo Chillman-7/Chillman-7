@@ -5,17 +5,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:243B55,100:4776E6&height=220&section=header&text=VARUN%20PATIL&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20AI%20ENGINEERING&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:243B55,100:4776E6&height=220&section=header&text=VARUN%20PATIL&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20GENERATIVE%20AI&descAlignY=60&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Associate+Software+Engineer+%40+Rakuten;Java+%7C+Spring+Boot+%7C+Microservices;Generative+AI+%7C+RAG+%7C+Agentic+AI;Building+Scalable+%26+Intelligent+Systems" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%40+Rakuten;Java+%7C+Spring+Boot+%7C+Kafka+%7C+Microservices;LLMs+%7C+RAG+%7C+LangGraph+%7C+Agentic+AI;Building+Scalable+%26+Intelligent+Systems" />
 
 <br/><br/>
 
 <a href="https://github.com/chillman-7">
 <img src="https://komarev.com/ghpvc/?username=chillman-7&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
 </a>
-<img src="https://img.shields.io/badge/LeetCode-600%2B%20Solved-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LeetCode-650%2B%20Solved%20%7C%201550%2B%20Rating-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Focus-Backend%20%2B%20GenAI-blue?style=for-the-badge"/>
 
 </div>
 
@@ -23,57 +23,79 @@
 
 ## 👨‍💻 About Me
 
-Hey! I'm **Varun Patil**, a Software Engineer at **Rakuten**, passionate about engineering scalable backend systems and building intelligent AI-powered applications.
+I'm **Varun Patil**, a **Software Engineer (Backend + AI)** at **Rakuten India**, Bengaluru. I build high-volume backend services in Java and Spring Boot, and I'm now applying that production mindset to Generative AI and LLM systems.
 
-I enjoy working at the intersection of **Backend Engineering, Distributed Systems, and Artificial Intelligence**.
+- 💼 **Backend engineering:** REST APIs across 4+ Order Management microservices on an eCommerce platform serving **10M+ users**, with Apache Kafka for real-time order events.
+- ⚡ **Measurable impact:** API response times **-25%**, SQL/JPA query latency **-30%**, and **35+** production fallout tickets resolved, cutting recurring errors by **20%**.
+- 🤖 **Currently building:** a multi-agent **Root Cause Analysis** platform with LangGraph, Claude 3.5 Sonnet and FastAPI, backed by hybrid RAG (Qdrant + OpenSearch BM25, RRF fusion, BGE re-ranking) and evaluated with Ragas.
+- 🏷️ **NLP:** contributed to a transformer-based product attribute extraction system for eCommerce catalog enrichment.
+- 🧠 **Problem solving:** **650+** LeetCode problems solved, contest rating **1550+**.
+- 🎓 B.E. in Computer Science & Engineering, RNS Institute of Technology (CGPA 8.5/10).
 
-- 💼 Associate Software Engineer @ Rakuten
-- ☕ Focused on Java, Spring Boot, Microservices & Backend Architecture.
-- 🤖 Exploring Generative AI, Agentic AI, RAG & LLM-powered applications.
-- ⚡ Interested in Apache Kafka, distributed systems, system design & cloud infrastructure.
-- 🧠 Solved **600+ problems on LeetCode**.
-- 🏷️ Built an NLP pipeline for product attribute extraction (PyTorch + BERT).
-- 🚀 Always learning, experimenting and building solutions to real-world problems.
+📫 **Open to conversations on backend engineering, distributed systems and applied GenAI.**
 
 ---
 
 ## 🛠️ Tech Stack & Technologies
 
-### ☕ Backend Engineering & Programming
+### ☕ Languages & Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,spring,python,pytorch,nodejs,express,fastapi&perline=7" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,js,cpp,fastapi,nodejs,express&perline=8" />
 </p>
+
+`Spring Data JPA` `Hibernate` `REST APIs` `Microservices` `Event-Driven Architecture` `SQL Optimization`
 
 ### 🤖 Generative AI & Agentic AI
 
 <p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-202020?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs-0A66C2?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude_3.5_Sonnet-D97757?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/RAG-6741D9?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Agentic_AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-0A66C2?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Embeddings-00897B?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-00897B?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Guardrails-C62828?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
 </p>
+
+### 🔎 Search, Vector Databases & Retrieval
+
+<p>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"/>
+</p>
+
+`Hybrid Search` `BM25` `Reciprocal Rank Fusion` `Cross-Encoder Re-Ranking (BGE)` `Embeddings` `Semantic Search`
+
+### 🧬 NLP & Evaluation
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch&perline=1" />
+</p>
+
+`Transformer-based NLP` `Attribute Extraction (NER)` `Ragas (LLM/RAG Evaluation)` `Drain3 Log Parsing` `Microsoft Presidio (PII Redaction)`
 
 ### 🗄️ Databases & Messaging
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,kafka&perline=5"/>
+<img src="https://skillicons.dev/icons?i=kafka,mysql,postgres,mongodb,redis&perline=5"/>
+<img src="https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white"/>
 </p>
 
-### ⚛️ Frontend Development
+### ☁️ Cloud, DevOps & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,redux,js,ts,html,css,tailwind&perline=7"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,postman&perline=6"/>
 </p>
 
-### ⚙️ DevOps, Cloud & Developer Tools
+### ⚛️ Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,git,github,linux,postman&perline=8"/>
+<img src="https://skillicons.dev/icons?i=react&perline=1"/>
 </p>
 
 ---
@@ -103,10 +125,11 @@ An enterprise order management solution within Rakuten's ecosystem, designed to 
 
 **Natural Language Processing | Information Extraction | Deep Learning | MLOps**
 
-An end-to-end NLP system that extracts structured product attributes (color, size, material, brand and more) from unstructured Japanese e-commerce listings, so every prediction is traceable to its source text.
+A transformer-based NLP system, which I contributed to, that extracts structured product attributes (color, size, material, brand and more) from unstructured Japanese e-commerce listings, so every prediction is traceable to its source text.
 
 - 🧠 Joint BERT span-extraction model in PyTorch: attribute names and product text are encoded together in a single pass.
 - 🎯 Span-exclusivity loss plus hard-negative mining over confusion groups to separate look-alike attributes (e.g. Color vs. Representative Color).
+- 🔌 My focus: model inference, prediction post-processing and REST APIs for catalog enrichment and search.
 - 📦 Full lifecycle: balanced dataset sampling, preprocessing, training, per-attribute evaluation, HTML reporting and an inference CLI.
 - ✅ Unit tests, GitHub Actions CI and a one-command demo that runs on synthetic data.
 
@@ -154,13 +177,13 @@ A comprehensive EdTech platform designed to connect students and instructors thr
 
 | Domain | Technologies & Concepts |
 |:---|:---|
-| Backend Engineering | Java, Spring Boot, Spring Security, JPA, Hibernate |
+| Backend Engineering | Java, Spring Boot, Spring Data JPA, Hibernate, REST APIs |
 | System Design | Microservices, Design Patterns, Distributed Systems |
 | Messaging & Infrastructure | Apache Kafka, Redis, Event-Driven Architecture |
 | Generative AI | LLMs, Embeddings, Prompt Engineering |
-| RAG Engineering | Vector Databases, Semantic Search, Reranking |
-| Agentic AI | LangGraph, Multi-Agent Systems, Tool Calling, MCP |
-| DevOps & Cloud | Docker, Kubernetes, AWS, Azure, CI/CD |
+| RAG Engineering | Hybrid Search (Qdrant + OpenSearch), RRF, Re-Ranking, Ragas |
+| Agentic AI | LangGraph, Multi-Agent Systems, Guardrails, Human-in-the-Loop |
+| DevOps & Cloud | Docker, Kubernetes, AWS, CI/CD |
 
 ---
 
