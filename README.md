@@ -106,18 +106,18 @@ I'm **Varun Patil**, a **Software Engineer (Backend + AI)** at **Rakuten India**
 <i>Building enterprise applications, production NLP pipelines, and intelligent AI-powered systems.</i>
 </p>
 
-### 01. 🏢 Order Management Dashboard — Rakuten
+### 01. 📡 Telecom B2C Order Management (Project Mirai) — Rakuten
 
-**Enterprise Engineering | Distributed Systems | High-Volume Order Processing**
+**Backend Engineering | Microservices | Event-Driven Systems | High-Volume Order Processing**
 
-An enterprise order management solution within Rakuten's ecosystem, designed to support high-volume order operations and provide visibility into critical order workflows.
+Spring Boot backend development on Rakuten's telecom B2C **Mirai** project: order management microservices for a platform supporting **10M+ users**.
 
-- ⚡ Developed using React.js and Spring Boot for enterprise application development.
-- 🔄 Integrated Apache Kafka for event-driven communication and asynchronous processing.
-- 📊 Supports operational visibility across large-scale order management workflows.
-- 🏗️ Built within an ecosystem designed to support high-throughput order processing.
+- ⚡ Developed and maintained REST APIs across **4+ Order Management microservices** using Java and Spring Boot, improving API response times by **25%**.
+- 🔄 Built event-driven order status updates and event-payload publishing with **Apache Kafka**, enabling real-time downstream order fulfillment across distributed services.
+- 🗄️ Optimized **Spring Data JPA and SQL** queries for order history, details and updates, reducing query execution latency by **30%** in a high-volume system.
+- 🛠️ Resolved **35+** production order fallout and API exception tickets through log analysis and debugging, reducing recurring processing errors by **20%**.
 
-**Tech Stack:** `Java` `Spring Boot` `React.js` `Apache Kafka`
+**Tech Stack:** `Java` `Spring Boot` `Spring Data JPA` `Apache Kafka` `SQL` `Microservices` `REST APIs`
 
 ---
 
@@ -141,19 +141,18 @@ A transformer-based NLP system, which I contributed to, that extracts structured
 
 ---
 
-### 03. 🧠 DocuChat — Intelligent Document Q&A
+### 03. 🏢 Order Management Dashboard — Rakuten
 
-**Generative AI | Retrieval-Augmented Generation | LLM Applications**
+**Enterprise Engineering | Distributed Systems | High-Volume Order Processing**
 
-An intelligent document conversation platform that enables users to upload documents and interact with their content through natural language queries.
+An enterprise order management solution within Rakuten's ecosystem, designed to support high-volume order operations and provide visibility into critical order workflows.
 
-- 📄 Processes uploaded documents into searchable knowledge bases.
-- 🔍 Implements Retrieval-Augmented Generation (RAG) to retrieve relevant document context.
-- 🧬 Uses embeddings and vector similarity search for semantic document retrieval.
-- 💬 Maintains conversational context to support natural follow-up questions.
-- 🎯 Generates context-aware answers grounded in retrieved document information.
+- ⚡ Developed using React.js and Spring Boot for enterprise application development.
+- 🔄 Integrated Apache Kafka for event-driven communication and asynchronous processing.
+- 📊 Supports operational visibility across large-scale order management workflows.
+- 🏗️ Built within an ecosystem designed to support high-throughput order processing.
 
-**Tech Stack:** `Python` `LangChain` `Pinecone` `LLMs` `Embeddings` `RAG`
+**Tech Stack:** `Java` `Spring Boot` `React.js` `Apache Kafka`
 
 ---
 
