@@ -11,6 +11,8 @@
 
 <br/><br/>
 
+### 🌐 [**View my Portfolio → chillman-7.github.io**](https://chillman-7.github.io)
+
 <a href="https://github.com/chillman-7">
 <img src="https://komarev.com/ghpvc/?username=chillman-7&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
 </a>
@@ -210,12 +212,18 @@ A comprehensive EdTech platform designed to connect students and instructors thr
 
 ## 🤝 Let's Connect
 
+Portfolio: **[chillman-7.github.io](https://chillman-7.github.io)** · LinkedIn: **[varun-patil](https://www.linkedin.com/in/varun-patil-7b5694284/)**
+
 I'm always interested in connecting with engineers, exploring interesting ideas, and building impactful technology.
 
 <div align="center">
 
 <a href="mailto:varunpes34@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://chillman-7.github.io">
+<img src="https://img.shields.io/badge/Portfolio-4776E6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="https://github.com/chillman-7">
