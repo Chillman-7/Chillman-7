@@ -38,16 +38,72 @@ I'm **Varun Patil**, a **Software Engineer (Backend + AI)** at **Rakuten India**
 
 ## 🛠️ Tech Stack & Technologies
 
-| Area | Technologies |
-|:---|:---|
-| ☕ **Languages & Backend** | `Java` `Python` `JavaScript` `SQL` `C++` `Spring Boot` `Spring Data JPA` `Hibernate` `FastAPI` `Node.js` `Express.js` `REST APIs` `Microservices` `Event-Driven Architecture` |
-| 🤖 **Generative & Agentic AI** | `LLMs` `LangGraph` `LangChain` `RAG` `Claude 3.5 Sonnet` `Multi-Agent Systems` `Prompt Engineering` `Guardrails` `Pydantic` `Human-in-the-Loop` |
-| 🔎 **Search & Vector DBs** | `Pinecone` `Qdrant` `OpenSearch` `Elasticsearch` `Hybrid Search` `BM25` `Reciprocal Rank Fusion` `Cross-Encoder Re-Ranking (BGE)` `Embeddings` `Semantic Search` |
-| 🧬 **NLP & Evaluation** | `PyTorch` `Transformer-based NLP` `Attribute Extraction (NER)` `Ragas` `Drain3` `Microsoft Presidio` |
-| 🗄️ **Databases & Messaging** | `Apache Kafka` `MySQL` `PostgreSQL` `MongoDB` `Couchbase` `Redis` `SQL Query Optimization` |
-| ☁️ **Cloud & DevOps** | `AWS` `Docker` `Kubernetes` `CI/CD` `Git` `GitHub` `Postman` |
-| ⚛️ **Frontend** | `ReactJS` |
-| 📚 **Fundamentals** | `DSA` `OOP` `DBMS` `OS` `Computer Networks` `Distributed Systems` |
+<table>
+<tr>
+<td valign="top" width="50%">
+
+#### 🟠 ☕ Languages & Backend
+
+<kbd>&nbsp;Java&nbsp;</kbd> <kbd>&nbsp;Python&nbsp;</kbd> <kbd>&nbsp;JavaScript&nbsp;</kbd> <kbd>&nbsp;SQL&nbsp;</kbd> <kbd>&nbsp;C++&nbsp;</kbd> <kbd>&nbsp;Spring Boot&nbsp;</kbd> <kbd>&nbsp;Spring Data JPA&nbsp;</kbd> <kbd>&nbsp;Hibernate&nbsp;</kbd> <kbd>&nbsp;FastAPI&nbsp;</kbd> <kbd>&nbsp;Node.js&nbsp;</kbd> <kbd>&nbsp;Express.js&nbsp;</kbd> <kbd>&nbsp;REST APIs&nbsp;</kbd> <kbd>&nbsp;Microservices&nbsp;</kbd> <kbd>&nbsp;Event-Driven Architecture&nbsp;</kbd>
+
+</td>
+<td valign="top" width="50%">
+
+#### 🟣 🤖 Generative & Agentic AI
+
+<kbd>&nbsp;LLMs&nbsp;</kbd> <kbd>&nbsp;LangGraph&nbsp;</kbd> <kbd>&nbsp;LangChain&nbsp;</kbd> <kbd>&nbsp;RAG&nbsp;</kbd> <kbd>&nbsp;Claude 3.5 Sonnet&nbsp;</kbd> <kbd>&nbsp;Multi-Agent Systems&nbsp;</kbd> <kbd>&nbsp;Prompt Engineering&nbsp;</kbd> <kbd>&nbsp;Guardrails&nbsp;</kbd> <kbd>&nbsp;Pydantic&nbsp;</kbd> <kbd>&nbsp;Human-in-the-Loop&nbsp;</kbd>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+#### 🔵 🔎 Search & Vector DBs
+
+<kbd>&nbsp;Pinecone&nbsp;</kbd> <kbd>&nbsp;Qdrant&nbsp;</kbd> <kbd>&nbsp;OpenSearch&nbsp;</kbd> <kbd>&nbsp;Elasticsearch&nbsp;</kbd> <kbd>&nbsp;Hybrid Search&nbsp;</kbd> <kbd>&nbsp;BM25&nbsp;</kbd> <kbd>&nbsp;RRF&nbsp;</kbd> <kbd>&nbsp;BGE Re-Ranking&nbsp;</kbd> <kbd>&nbsp;Embeddings&nbsp;</kbd> <kbd>&nbsp;Semantic Search&nbsp;</kbd>
+
+</td>
+<td valign="top" width="50%">
+
+#### 🟢 🧬 NLP & Evaluation
+
+<kbd>&nbsp;PyTorch&nbsp;</kbd> <kbd>&nbsp;Transformer NLP&nbsp;</kbd> <kbd>&nbsp;Attribute Extraction (NER)&nbsp;</kbd> <kbd>&nbsp;Ragas&nbsp;</kbd> <kbd>&nbsp;Drain3&nbsp;</kbd> <kbd>&nbsp;Presidio (PII)&nbsp;</kbd>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+#### 🔴 🗄️ Databases & Messaging
+
+<kbd>&nbsp;Apache Kafka&nbsp;</kbd> <kbd>&nbsp;MySQL&nbsp;</kbd> <kbd>&nbsp;PostgreSQL&nbsp;</kbd> <kbd>&nbsp;MongoDB&nbsp;</kbd> <kbd>&nbsp;Couchbase&nbsp;</kbd> <kbd>&nbsp;Redis&nbsp;</kbd> <kbd>&nbsp;SQL Optimization&nbsp;</kbd>
+
+</td>
+<td valign="top" width="50%">
+
+#### 🟡 ☁️ Cloud & DevOps
+
+<kbd>&nbsp;AWS&nbsp;</kbd> <kbd>&nbsp;Docker&nbsp;</kbd> <kbd>&nbsp;Kubernetes&nbsp;</kbd> <kbd>&nbsp;CI/CD&nbsp;</kbd> <kbd>&nbsp;Git&nbsp;</kbd> <kbd>&nbsp;GitHub&nbsp;</kbd> <kbd>&nbsp;Postman&nbsp;</kbd>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+#### 🩵 ⚛️ Frontend
+
+<kbd>&nbsp;ReactJS&nbsp;</kbd>
+
+</td>
+<td valign="top" width="50%">
+
+#### 🤍 📚 Fundamentals
+
+<kbd>&nbsp;DSA&nbsp;</kbd> <kbd>&nbsp;OOP&nbsp;</kbd> <kbd>&nbsp;DBMS&nbsp;</kbd> <kbd>&nbsp;OS&nbsp;</kbd> <kbd>&nbsp;Computer Networks&nbsp;</kbd> <kbd>&nbsp;Distributed Systems&nbsp;</kbd>
+
+</td>
+</tr>
+</table>
 
 ---
 
