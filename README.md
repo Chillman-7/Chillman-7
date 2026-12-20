@@ -32,6 +32,7 @@ I enjoy working at the intersection of **Backend Engineering, Distributed System
 - 🤖 Exploring Generative AI, Agentic AI, RAG & LLM-powered applications.
 - ⚡ Interested in Apache Kafka, distributed systems, system design & cloud infrastructure.
 - 🧠 Solved **600+ problems on LeetCode**.
+- 🏷️ Built an NLP pipeline for product attribute extraction (PyTorch + BERT).
 - 🚀 Always learning, experimenting and building solutions to real-world problems.
 
 ---
@@ -41,7 +42,7 @@ I enjoy working at the intersection of **Backend Engineering, Distributed System
 ### ☕ Backend Engineering & Programming
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,spring,python,nodejs,express,fastapi&perline=6" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,pytorch,nodejs,express,fastapi&perline=7" />
 </p>
 
 ### 🤖 Generative AI & Agentic AI
@@ -80,7 +81,7 @@ I enjoy working at the intersection of **Backend Engineering, Distributed System
 ## 🚀 Featured Projects
 
 <p align="center">
-<i>Building enterprise applications, automating business workflows, and developing intelligent AI-powered systems.</i>
+<i>Building enterprise applications, production NLP pipelines, and intelligent AI-powered systems.</i>
 </p>
 
 ### 01. 🏢 Order Management Dashboard — Rakuten
@@ -98,18 +99,22 @@ An enterprise order management solution within Rakuten's ecosystem, designed to 
 
 ---
 
-### 02. 🤖 BillAgent — Billing Workflow Automation
+### 02. 🏷️ Product Attribute Extraction — Japanese E-Commerce NLP
 
-**Business Process Automation | Internal Tooling | Full-Stack Development**
+**Natural Language Processing | Information Extraction | Deep Learning | MLOps**
 
-An internal automation tool designed to help the billing team eliminate repetitive manual Couchbase document population and streamline operational workflows.
+An end-to-end NLP system that extracts structured product attributes (color, size, material, brand and more) from unstructured Japanese e-commerce listings, so every prediction is traceable to its source text.
 
-- ⚡ Automates manual Couchbase document-filling tasks performed by the billing team.
-- 🗄️ Integrates with Couchbase to simplify document population workflows.
-- 🔗 Built with a FastAPI backend and React-based frontend.
-- 🎯 Reduces repetitive manual effort and improves operational efficiency.
+- 🧠 Joint BERT span-extraction model in PyTorch: attribute names and product text are encoded together in a single pass.
+- 🎯 Span-exclusivity loss plus hard-negative mining over confusion groups to separate look-alike attributes (e.g. Color vs. Representative Color).
+- 📦 Full lifecycle: balanced dataset sampling, preprocessing, training, per-attribute evaluation, HTML reporting and an inference CLI.
+- ✅ Unit tests, GitHub Actions CI and a one-command demo that runs on synthetic data.
 
-**Tech Stack:** `Python` `FastAPI` `React.js` `Couchbase`
+**Tech Stack:** `Python` `PyTorch` `Transformers` `BERT` `NLP` `pandas`
+
+<a href="https://github.com/Chillman-7/product-attribute-extraction">
+<img src="https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 ---
 
