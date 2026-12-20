@@ -38,65 +38,16 @@ I'm **Varun Patil**, a **Software Engineer (Backend + AI)** at **Rakuten India**
 
 ## 🛠️ Tech Stack & Technologies
 
-### ☕ Languages & Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,spring,python,js,cpp,fastapi,nodejs,express&perline=8" />
-</p>
-
-`Spring Data JPA` `Hibernate` `REST APIs` `Microservices` `Event-Driven Architecture` `SQL Optimization`
-
-### 🤖 Generative AI & Agentic AI
-
-<p>
-<img src="https://img.shields.io/badge/LangGraph-202020?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-0A66C2?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude_3.5_Sonnet-D97757?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-6741D9?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agentic_AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-00897B?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Guardrails-C62828?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-</p>
-
-### 🔎 Search, Vector Databases & Retrieval
-
-<p>
-<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"/>
-</p>
-
-`Hybrid Search` `BM25` `Reciprocal Rank Fusion` `Cross-Encoder Re-Ranking (BGE)` `Embeddings` `Semantic Search`
-
-### 🧬 NLP & Evaluation
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch&perline=1" />
-</p>
-
-`Transformer-based NLP` `Attribute Extraction (NER)` `Ragas (LLM/RAG Evaluation)` `Drain3 Log Parsing` `Microsoft Presidio (PII Redaction)`
-
-### 🗄️ Databases & Messaging
-
-<p>
-<img src="https://skillicons.dev/icons?i=kafka,mysql,postgres,mongodb,redis&perline=5"/>
-<img src="https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white"/>
-</p>
-
-### ☁️ Cloud, DevOps & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,postman&perline=6"/>
-</p>
-
-### ⚛️ Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react&perline=1"/>
-</p>
+| Area | Technologies |
+|:---|:---|
+| ☕ **Languages & Backend** | `Java` `Python` `JavaScript` `SQL` `C++` `Spring Boot` `Spring Data JPA` `Hibernate` `FastAPI` `Node.js` `Express.js` `REST APIs` `Microservices` `Event-Driven Architecture` |
+| 🤖 **Generative & Agentic AI** | `LLMs` `LangGraph` `LangChain` `RAG` `Claude 3.5 Sonnet` `Multi-Agent Systems` `Prompt Engineering` `Guardrails` `Pydantic` `Human-in-the-Loop` |
+| 🔎 **Search & Vector DBs** | `Pinecone` `Qdrant` `OpenSearch` `Elasticsearch` `Hybrid Search` `BM25` `Reciprocal Rank Fusion` `Cross-Encoder Re-Ranking (BGE)` `Embeddings` `Semantic Search` |
+| 🧬 **NLP & Evaluation** | `PyTorch` `Transformer-based NLP` `Attribute Extraction (NER)` `Ragas` `Drain3` `Microsoft Presidio` |
+| 🗄️ **Databases & Messaging** | `Apache Kafka` `MySQL` `PostgreSQL` `MongoDB` `Couchbase` `Redis` `SQL Query Optimization` |
+| ☁️ **Cloud & DevOps** | `AWS` `Docker` `Kubernetes` `CI/CD` `Git` `GitHub` `Postman` |
+| ⚛️ **Frontend** | `ReactJS` |
+| 📚 **Fundamentals** | `DSA` `OOP` `DBMS` `OS` `Computer Networks` `Distributed Systems` |
 
 ---
 
